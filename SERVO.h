@@ -1,6 +1,5 @@
 /* 
  * File:   SERVO.h
- * Author: arabm
  *
  * Created on November 27, 2025, 7:43 PM
  */
